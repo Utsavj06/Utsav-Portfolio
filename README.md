@@ -26,9 +26,21 @@ Please review and update these items:
 - Confirm that every project can be publicly displayed.
 - Add a downloadable resume PDF if desired.
 
-## Deployment
+## Deployment (GitHub Pages)
 
-Push the project to GitHub and import it into Vercel. The project uses standard Next.js configuration and can also be deployed to other Node.js hosting providers.
+This project is configured for static export and deploys automatically via GitHub Actions.
+
+**Live URL (after setup):** https://utsavj06.github.io/Utsav-Portfolio/
+
+### One-time GitHub setup
+
+1. Push these changes to the `main` branch.
+2. Open the repo → **Settings** → **Pages**.
+3. Under **Build and deployment** → **Source**, choose **GitHub Actions**.
+4. Wait for the **Deploy to GitHub Pages** workflow to finish (Actions tab).
+5. Open https://utsavj06.github.io/Utsav-Portfolio/
+
+Every push to `main` rebuilds and redeploys the site.
 
 ## Content integrity
 
